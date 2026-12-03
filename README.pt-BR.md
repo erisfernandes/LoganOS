@@ -71,7 +71,7 @@ Ele pergunta antes de remover e pergunta de novo antes de apagar os seus dados.
   - `loganos-servicos`: lê a lista de serviços, as portas abertas e os discos.
   - `loganos-ajudante`: lê a saúde dos discos (SMART), as atualizações do sistema, as versões, o resumo do Pi-hole e o estado do HTTPS.
   - `loganos-pedidos`: religa um serviço que falhou, monta e desmonta discos USB, faz o backup, atualiza o LoganOS e o cofre de senhas opcional. O pedido é só um nome de arquivo, conferido contra padrões fixos.
-- Sem telemetria. Saídas para a internet, todas opcionais ou sob pedido: teste de velocidade (Cloudflare), versões novas (GitHub), ntfy.sh como reserva dos avisos, conferência do DNS (`www.google.com`) e as páginas que você guarda no Links.
+- Sem telemetria. Saídas para a internet, todas opcionais ou sob pedido: teste de velocidade (Cloudflare), versões novas (GitHub), ntfy.sh como reserva dos avisos, conferência do DNS (`www.google.com`), as páginas que você guarda no Links, o ícone de cada serviço que vira atalho e o Internet Archive para os links novos (desligado de fábrica). O Links e os ícones dos atalhos nunca abrem os endereços internos do próprio servidor (loopback e link-local).
 
 ## Suporte
 

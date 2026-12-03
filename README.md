@@ -71,7 +71,7 @@ It asks before removing anything, and asks again before deleting your data.
   - `loganos-servicos`: reads the list of services, open ports and disks.
   - `loganos-ajudante`: reads disk health (SMART), system updates, versions, the Pi-hole summary and the HTTPS state.
   - `loganos-pedidos`: restarts a service that has failed, mounts and unmounts USB disks, runs the backup, updates LoganOS and the optional password vault. The request is only a file name, checked against fixed patterns.
-- No telemetry. Outbound connections, all optional or on demand: speed test (Cloudflare), new versions (GitHub), ntfy.sh as a notification fallback, a DNS check (`www.google.com`), and the pages you save in Links.
+- No telemetry. Outbound connections, all optional or on demand: speed test (Cloudflare), new versions (GitHub), ntfy.sh as a notification fallback, a DNS check (`www.google.com`), the pages you save in Links, the icon of each service you add as a shortcut, and the Internet Archive for new links (off by default). Links and shortcut icons never open the server's own loopback or link-local addresses.
 
 ## Support
 

@@ -1,0 +1,34 @@
+name: Bug report
+description: Something does not work as expected.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: LoganOS version
+      description: Shown at the bottom of the page, or in Settings, Security, Versions.
+      placeholder: "1.97.0"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: Output of `cat /etc/os-release | head -2` and `uname -m`.
+      placeholder: "Debian GNU/Linux 13, x86_64"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Exported log
+      description: Settings, Security, Export logs. Attach the file; remove anything private before sending.
+    validations:
+      required: true

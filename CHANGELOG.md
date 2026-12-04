@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.99.9 (2026-12-04)
+
+Brings everything since 1.83.0 in a single update.
+
+- **Security fixes**: the root helpers no longer follow symbolic links inside a disk and refuse system mount points; login attempts are counted before the password check; Links and shortcut icons never open the server's own loopback or link-local addresses; S3 requests cannot be replayed; uploads in progress reserve their disk space; the notification topic no longer answers other sites.
+- **Settings, Network**: automatic or fixed address, mask, router, DNS and device name, for NetworkManager, systemd-networkd or ifupdown. After applying, confirm at the new address within 3 minutes, or the server goes back to the previous setting by itself.
+- **Settings, Access**: HTTPS on the home network (port 8443, certificate made by the server), with a button to download the certificate and how to trust it on Windows and iPhone; trusted reverse proxies.
+- **Backup**: optional encryption with a password (`--decifrar-backup` to open a file by hand); received backups can go to a disk; a network folder (NFS or SMB) can be the destination of the folder copy; a first-steps dialog after the account is created.
+- **Updates**: Update button for apps in containers (compose and docker run), with an automatic schedule for apps, Vaultwarden (backup first) and the system (apt); optional notice of a new LoganOS version; a data version check after updating.
+- **Power**: power outage by a UPS with USB (NUT) or a watched outlet, with shutdown and Wake-on-LAN.
+- **Disks**: HDD standby after 10 minutes without use; create and remove Samba shares from the page.
+- New **Onix** system app: Markdown notes compatible with Obsidian, with git.
+- **Tasks**: calendar feed (.ics) for the tasks marked to show in the calendar; "every N days" counts from the day it was done.
+- Shortcuts show the logo of each installed service; system apps have their own icons; the LoganOS logo is the default icon. A search box in Settings.
+- Terminal commands in English and Spanish.
+- Fixes: two root jobs writing the same file at the same time; fixed columns in the service and version tables; no sideways scrolling in Tasks on phones; reads work on machines without LEDs or common system programs.
+
 ## 1.83.0 (2026-11-25)
 
 Brings everything since 1.69.1 in a single update.

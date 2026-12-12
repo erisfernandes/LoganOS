@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.102.2 (2026-12-12)
+
+Brings everything since 1.99.9 in a single update.
+
+- **New dark theme**: near-black background, gray cards and blue only for actions. Solid blue main buttons, gray secondary and icon buttons, blue switches. The light theme is unchanged.
+- The LoganOS logo is white in the dark theme and appears next to the title at the top of the page. The footer no longer shows the version number (it stays in Security, Versions).
+- **Camera**: cameras that ask for a username and password on the video stream are supported, and the camera settings open the camera's own page. The stream source with the password is kept after the server restarts.
+- **Notices**: a "N program crashes today" notice when three or more crashes happen in a day.
+
 ## 1.99.9 (2026-12-04)
 
 Brings everything since 1.83.0 in a single update.

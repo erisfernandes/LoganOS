@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.108.1 (2026-12-12)
+
+Brings everything since 1.102.2 in a single update.
+
+- **Server summary**: each card shows its usage in a ring around the icon, with colors by level and an (i) for details.
+- **Settings**: Appearance in a single card (title, theme and language); the title saves by itself; choice lists and tips in a single style.
+- **Change password** for locked notes and locked Links collections, from the page. Old backups still open with the old password.
+- **Automatic update notice**: a notification when the automatic system update installs packages (Notifications, Updates type).
+- **HTTPS on the home network** listens only on the home network address, so it no longer takes the port of `tailscale serve`, and refuses to start on a port already in use.
+- **One update at a time**: LoganOS waits for app updates, and apps wait for LoganOS.
+- Camera: edit the connection of a camera. Backup: delete an old backup.
+- Stronger red for problems, white number on the notification badge, the (i) tips always fit on the screen, the tab icon shows the logo (yellow without HTTPS).
+- Text is truly centered in buttons, period choices and the title; the summary numbers stay white and only the ring shows the level.
+- Phones: fixes in the services table and in the home screen app on iPhone (no blur at the top).
+
 ## 1.102.2 (2026-12-12)
 
 Brings everything since 1.99.9 in a single update.

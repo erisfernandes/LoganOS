@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.109.1 (2026-12-13)
+
+- **New light theme**, in the same design as the dark one: light gray background, white cards, near-black text, solid blue main buttons with white text, white secondary and icon buttons with a soft shadow, and blue only for actions and icons.
+- **Server summary**: the icon uses the text color and the ring shows the level in green, orange or red.
+- **iPhone home screen app**: no more blur at the top. The pull-to-refresh wheel only exists during the gesture, and the floating notice shows at the bottom in the app.
+
 ## 1.108.1 (2026-12-12)
 
 Brings everything since 1.102.2 in a single update.

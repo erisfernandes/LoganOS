@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.112.5 (2026-12-14)
+
+Brings everything since 1.109.1 in a single update.
+
+- **Shortcuts** in a compact list: groups side by side in columns on the computer, up to 5 shortcuts in view with scrolling, icon-only Add and Edit buttons, Add group in the grid.
+- **Phones**: the header stays at the top and the tabs move to a floating bar at the bottom, kept in view while scrolling, also in the iPhone home screen app. Pull to refresh is firmer and no longer moves the page.
+- **Camera motion on its own topic**: motion notices from registered xiaofang-free cameras go to a separate notification topic.
+- Home screen icon and favicon with the wolf: white with HTTPS, gray without.
+- Server summary without lines between the gauges; smaller tab titles.
+
 ## 1.109.1 (2026-12-13)
 
 - **New light theme**, in the same design as the dark one: light gray background, white cards, near-black text, solid blue main buttons with white text, white secondary and icon buttons with a soft shadow, and blue only for actions and icons.

@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.119.1 (2026-12-19)
+
+Brings everything since 1.112.5 in a single update.
+
+- **Monitor redesigned**: each card shows the average, peak and limit of the period under its title, with a blue chart and no value axis. Network and Internet show two columns (current speed and the period total). Gaps with no reading are a striped band over the chart, with a single legend for the section.
+- **App Store** in Services, in its own window, by category, with 20 apps. Apps that cannot run on the machine are dimmed; installed ones carry an Installed tag.
+- **Hardware card** in the Monitor: disks, memory, processor, network, USB, Bluetooth and video, with a notice when something is wrong.
+- **Cameras**: all cameras side by side, direction arrows over the image for cameras that pan, a video path after the IP for cameras that use other addresses, and the Live tag over the image with the camera list and buttons aligned below it.
+- **Services**: a service that keeps restarting now counts as failed and sends a notice with the last line of its log. Apps in containers with a memory limit can be updated from the page and keep the limit.
+- **Going back a version**: `python3 loganos.py --voltar-versao` returns to the version installed before the last update, and running it again moves forward. Manual updates (copying the file and running `--instalar`) now also keep the previous version.
+- **Power cuts**: shutting down for a power cut no longer waits behind a backup, nothing updates during a restore, and a restart waits for a backup that is arriving.
+- See [docs/decisions/0001-single-file.md](docs/decisions/0001-single-file.md) for why LoganOS ships as a single file.
+
 ## 1.112.5 (2026-12-14)
 
 Brings everything since 1.109.1 in a single update.
